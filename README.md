@@ -1,33 +1,42 @@
-# Hi there, I'm Robert! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brucebravehart/brucebravehart/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/brucebravehart/brucebravehart/main/assets/banner-light.svg" alt="Layered mountain skyline" width="100%">
+</picture>
 
-### 🚀 About Me
+# Hi, I'm Robert 👋
 
-I am a passionate **Programmer** from **Switzerland**. I love building tools that solve real-world problems, by little but impactful code. Currently I am studying Data Science at ETH.
+I'm a Data Science master's student at **ETH Zurich** with a bachelor's in Computer Science, also from ETH. I fly aircraft in my free time, so many of my projects end up in a cockpit: **flight simulation, VR and tools for pilots**.
 
-- ⚡ Fun fact: I spend more time talking about code sometimes than actually writing code.
+Previously: software engineering at Ategra and project work at Disney Research.
 
----
+## Featured projects
 
-### 📊 GitHub Metrics
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/brucebravehart/interactive-atc"><img src="https://brucebravehart.github.io/interactive_atc.png" alt="View from a VR cockpit, with a radio call transcribed on the instrument panel" width="100%"></a>
+      <h3><a href="https://github.com/brucebravehart/interactive-atc">Interactive ATC</a></h3>
+      <p>Practise air traffic control radio calls by voice, from a VR cockpit with hand tracking.</p>
+      <p><code>Unity</code> <code>Quest</code> <code>Whisper</code> · <a href="https://www.youtube.com/watch?v=NWjVJQr67Yk">Watch the demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/brucebravehart/vulkan-renderer"><img src="https://brucebravehart.github.io/vulkan_renderer.png" alt="A textured 3D model of a Viking room, drawn by the renderer" width="100%"></a>
+      <h3><a href="https://github.com/brucebravehart/vulkan-renderer">Vulkan Renderer</a></h3>
+      <p>A small, extensible real-time 3D renderer.</p>
+      <p><code>C++</code> <code>Vulkan</code> <code>GLFW</code></p>
+    </td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=brucebravehart&layout=compact&theme=transparent&hide_border=true&title_color=007acc" alt="Top Languages" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=brucebravehart&show_icons=true&theme=transparent&hide_border=true&title_color=007acc" alt="GitHub Stats" width="48%" />
-</p>
+- **[Flight Map](https://github.com/brucebravehart/flight-map)**: an offline-capable map for planning and flying, with GPS tracking and PDF charts. [Try it](https://brucebravehart.github.io/flight-map/)
+- **[Pager](https://github.com/brucebravehart/pager)**: a web app for sending alarms to your friends' phones, with a Rust backend. [Try it](https://brucebravehart.github.io/pager/)
+- **[Iron Eye](https://github.com/brucebravehart/iron-eye)**: asset research in Python and trade execution in Rust. Work in progress.
 
----
+## Tools I use
 
-### 🤝 Let's Connect
+**Data and ML:** Python, PyTorch, scikit-learn, SQL<br>
+**Systems and graphics:** C++, Rust, Vulkan, Unity
 
-<p align="left">
+## Get in touch
 
-<!-- LinkedIn Badge -->
-  <a href="https://www.linkedin.com/in/robert-fischer-30105b259/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <!-- Personal Website Badge -->
-  <a href="https://brucebravehart.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Personal_Site-%23FF5733.svg?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
-  </a>
-</p>
+I'm always happy to talk about aviation, graphics or machine learning. Find me on [LinkedIn](https://www.linkedin.com/in/robert-fischer-30105b259/) or see more on [my website](https://brucebravehart.github.io/).
