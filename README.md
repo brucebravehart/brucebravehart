@@ -14,13 +14,13 @@ Previously: software engineering at Ategra and project work at Disney Research.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/brucebravehart/interactive-atc"><img src="https://brucebravehart.github.io/interactive_atc.png" alt="View from a VR cockpit, with a radio call transcribed on the instrument panel" width="100%"></a>
+      <a href="https://github.com/brucebravehart/interactive-atc"><img src="https://brucebravehart.github.io/interactive_atc.webp" alt="View from a VR cockpit, with a radio call transcribed on the instrument panel" width="100%"></a>
       <h3><a href="https://github.com/brucebravehart/interactive-atc">Interactive ATC</a></h3>
       <p>Practise air traffic control radio calls by voice, from a VR cockpit with hand tracking.</p>
       <p><code>Unity</code> <code>Quest</code> <code>Whisper</code> · <a href="https://www.youtube.com/watch?v=NWjVJQr67Yk">Watch the demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/brucebravehart/vulkan-renderer"><img src="https://brucebravehart.github.io/vulkan_renderer.png" alt="A textured 3D model of a Viking room, drawn by the renderer" width="100%"></a>
+      <a href="https://github.com/brucebravehart/vulkan-renderer"><img src="https://brucebravehart.github.io/vulkan_renderer.webp" alt="A textured 3D model of a Viking room, drawn by the renderer" width="100%"></a>
       <h3><a href="https://github.com/brucebravehart/vulkan-renderer">Vulkan Renderer</a></h3>
       <p>A small, extensible real-time 3D renderer.</p>
       <p><code>C++</code> <code>Vulkan</code> <code>GLFW</code></p>
